@@ -42,6 +42,16 @@ const bentoProjects: (Project & { colSpan: number; rowSpan: number })[] = [
     rowSpan: 1,
   },
   {
+    title: "DockShip",
+    tags: ["Python", "FastAPI", "Docker", "AWS", "Terraform"],
+    description:
+      "Built a self-hosted deployment control plane for trusted GitHub repositories. It validates applications, builds Docker images, runs health checks, switches traffic through blue-green releases, and supports rollback.",
+    url: "https://github.com/RAJPRASHUL/DockShip",
+    impact: "Automated deployments · Blue-green releases · Rollback",
+    colSpan: 3,
+    rowSpan: 1,
+  },
+  {
     title: "ProgressMap — Productivity Dashboard",
     tags: ["JavaScript"],
     description:
